@@ -1,0 +1,86 @@
+body {
+    margin: 0;
+    font-family: 'Times New Roman', serif;
+    background-color: #f5f1e6; /* classic beige */
+    color: #2b2b2b;
+}
+
+/* Header */
+header {
+    background-color: #2b2b2b;
+    color: white;
+    text-align: left;
+    padding: 15px;
+}
+
+nav a {
+    color: #d4af37;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px;
+    background-color: #e8e2d3;
+}
+
+/* Sections */
+.section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Skills */
+.skills span {
+    display: inline-block;
+    background: #2b2b2b;
+    color: white;
+    margin: 10px;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+form input, form textarea {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    width: 60%;
+}
+
+button {
+    background-color: #2b2b2b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* Footer */
+footer {
+    background-color: #2b2b2b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
